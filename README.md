@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, eu sou o Pedro Henrique 👋
 
-<!--
-**pedrohenriq-dev/pedrohenriq-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tecnólogo em Análise e Desenvolvimento de Sistemas, com experiência em suporte, infraestrutura e redes. Hoje estou focado em me tornar **desenvolvedor Java back-end**.
 
-Here are some ideas to get you started:
+## 🔭 Estudando e praticando
+- Java e Programação Orientada a Objetos
+- SQL e bancos de dados
+- Git e GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Experiência prévia
+Microsoft 365, Active Directory, GLPI, suporte técnico e redes.
+
+## 📍 Localização
+Fortaleza-CE | Aberto a oportunidades presenciais, remotas ou em São Paulo
+
+## 📫 Contato
+LinkedIn: (coloque o link aqui depois)
